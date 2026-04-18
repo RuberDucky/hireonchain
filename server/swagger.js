@@ -101,6 +101,8 @@ async function main() {
       return { ...route, path: `/api/jobs${route.path === '/' ? '' : route.path}` };
     } else if (fileName === 'contracts') {
       return { ...route, path: `/api/contracts${route.path === '/' ? '' : route.path}` };
+    } else if (fileName === 'verifyTx') {
+      return { ...route, path: `/api${route.path === '/' ? '' : route.path}` };
     }
     return route;
   });
